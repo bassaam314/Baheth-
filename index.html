@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baheth - Your Intelligent Research Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <img src="Logo/ChatGPT Image Jan 9, 2026, 11_23_38 AM.png" alt="Baheth Logo" class="logo-img">
+            </a>
+            <div class="nav-center">
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#login" class="btn-login">Log In</a>
+                <a href="#start" class="btn-primary">Start writing</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Meet Your Intelligent<br>Research Assistant</h1>
+            <p class="hero-subtitle">The AI-powered workspace to help you<br>read, write, and organize research with ease.</p>
+            <a href="#start" class="btn-cta">Start writing <span class="cta-free">– it's free</span></a>
+            <div class="social-proof">
+                <div class="avatars">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="avatar">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="avatar">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User" class="avatar">
+                </div>
+                <span class="social-text">Loved by over 5 million academics</span>
+            </div>
+        </div>
+        <div class="hero-demo">
+            <div class="demo-container">
+                <div class="demo-sidebar">
+                    <div class="sidebar-header">
+                        <span class="sidebar-title">Library</span>
+                        <button class="btn-add">+</button>
+                        <button class="btn-collapse">«</button>
+                    </div>
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <input type="text" placeholder="Search library...">
+                    </div>
+                    <div class="sidebar-tabs">
+                        <button class="tab active">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="8" y1="6" x2="21" y2="6"></line>
+                                <line x1="8" y1="12" x2="21" y2="12"></line>
+                                <line x1="8" y1="18" x2="21" y2="18"></line>
+                                <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                                <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                            </svg>
+                            Sources
+                        </button>
+                        <button class="tab">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            Collections
+                        </button>
+                        <button class="btn-filter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                            </svg>
+                            Filter
+                        </button>
+                    </div>
+                    <div class="source-list">
+                        <div class="source-item">
+                            <span class="source-type">Article</span>
+                            <div class="source-badges">
+                                <span class="badge green">8.8</span>
+                                <span class="badge blue">Open Access</span>
+                            </div>
+                            <h4>Prototyping Hardware and Software Environment for Teaching Digital Circuit Design</h4>
+                            <p class="source-meta">Trost, Žemva, Verderber</p>
+                            <p class="source-journal">International Journal of Electrical Engin... - 2021</p>
+                            <span class="source-tag">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                HCI
+                            </span>
+                            <div class="source-actions">
+                                <button>+ Cite</button>
+                                <button>Details</button>
+                                <button>↗ Open</button>
+                                <button>PDF</button>
+                            </div>
+                        </div>
+                        <div class="source-item">
+                            <span class="source-type">Article</span>
+                            <span class="badge-if">IF 2.8</span>
+                            <h4>Artificial Intelligence in Autonomous Vehicles: Challenges and Opportunities</h4>
+                            <p class="source-meta">Hall, Smith, and Johnson</p>
+                            <p class="source-journal">Artificial Intelligence Review - 2021</p>
+                            <span class="source-tag ml">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                Machine Learning (+2)
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="demo-main">
+                    <div class="main-header">
+                        <span class="doc-title">Hardware Prototyping for Digital Systems:...</span>
+                        <div class="main-actions">
+                            <button>Publish</button>
+                            <button>Export</button>
+                            <button class="btn-icon">⚙</button>
+                            <button class="btn-icon">👤</button>
+                        </div>
+                    </div>
+                    <div class="document-content">
+                        <h2>Hardware Prototyping for Digital Systems: A Review</h2>
+                        <h3>Introduction</h3>
+                        <p>Traditional logic simulation has proven inadequate for comprehensive digital design verification due to its inability to interact with complete systems <span class="citation">(Trost et al., 2001)</span>. As a result, hardware prototyping has gained prominence as an <span class="text-fade">s before final which can range from icate 3-D models almost significant element of the</span></p>
+                        <div class="inline-ref">
+                            <span class="ref-type">Article</span>
+                            <span class="ref-cited">Cited by 400</span>
+                            <span class="ref-if">IF 8.8</span>
+                            <span class="ref-oa">Open Access</span>
+                            <h4>Prototyping Hardware and Software Environment for Teaching Digital Circuit Design</h4>
+                            <p>Trost, Žemva, Verderber</p>
+                            <p class="ref-journal">International Journal of Electrical Engin... - 2021</p>
+                            <blockquote>Interactions between the ribosomal exit tunnel and the nascent peptide can affect translation elongation rates. While previous...</blockquote>
+                        </div>
+                    </div>
+                </div>
+                <div class="demo-chat">
+                    <div class="chat-header">
+                        <span>»</span>
+                        <span>AI Chat</span>
+                        <div class="chat-actions">
+                            <button>😊</button>
+                            <button>+</button>
+                        </div>
+                    </div>
+                    <div class="chat-message user">
+                        <p>What did <span class="mention">@trost et al</span> conclude in this paper?</p>
+                    </div>
+                    <div class="chat-response">
+                        <p>The paper <span class="citation">(Trost et al., 2001)</span> discusses a prototyping hardware and software environment developed for teaching digital circuits, integrated circuits, and embedded systems. Here's a summary of the main points:</p>
+                        <ul>
+                            <li><strong>Environment:</strong> The system uses Field Programmable Gate Array modules for flexibility in digital design applications. It also includes software for hardware verification of logic circuits <span class="citation">(Trost et al., 2001)</span>.</li>
+                            <li><strong>Hardware:</strong> The hardware setup features FPGA modules (various Xilinx families) connected to a CPLD interface. This interface handles FPGA configuration and hardware verification. I/O modules facilitate standalone operation <span class="citation">(Trost et al., 2001)</span>.</li>
+                            <li><strong>Applications & Student Projects:</strong> The system is used in digital design practice courses, allowing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust">
+        <p class="trust-title">Trusted by Universities and businesses across the world</p>
+        <div class="trust-logos">
+            <div class="uni-logo">
+                <svg viewBox="0 0 100 40" class="logo-svg">
+                    <text x="5" y="25" font-size="10" fill="#1e2938">UNIVERSITY OF</text>
+                    <text x="5" y="35" font-size="12" font-weight="bold" fill="#1e2938">CAMBRIDGE</text>
+                </svg>
+            </div>
+            <div class="uni-logo">
+                <svg viewBox="0 0 100 40" class="logo-svg">
+                    <text x="5" y="25" font-size="10" fill="#1e2938">UNIVERSITY OF</text>
+                    <text x="5" y="35" font-size="12" font-weight="bold" fill="#1e2938">WATERLOO</text>
+                </svg>
+            </div>
+            <div class="uni-logo">
+                <svg viewBox="0 0 100 40" class="logo-svg">
+                    <text x="5" y="25" font-size="10" fill="#1e2938">UNIVERSITY OF</text>
+                    <text x="5" y="35" font-size="12" font-weight="bold" fill="#1e2938">OXFORD</text>
+                </svg>
+            </div>
+            <div class="uni-logo">
+                <svg viewBox="0 0 100 40" class="logo-svg">
+                    <text x="5" y="20" font-size="12" fill="#1e2938">Stanford</text>
+                    <text x="5" y="35" font-size="12" fill="#1e2938">University</text>
+                </svg>
+            </div>
+            <div class="uni-logo">
+                <svg viewBox="0 0 100 40" class="logo-svg">
+                    <text x="5" y="28" font-size="14" font-weight="bold" fill="#1e2938">Penn</text>
+                </svg>
+            </div>
+            <div class="uni-logo">
+                <svg viewBox="0 0 100 40" class="logo-svg">
+                    <text x="5" y="25" font-size="10" fill="#1e2938">UNIVERSITY OF</text>
+                    <text x="5" y="35" font-size="12" font-weight="bold" fill="#1e2938">CAMBRIDGE</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <span class="section-label">POWERFUL FEATURES</span>
+            <h2>Write, cite, and edit</h2>
+            <p>Features built to enhance your research and writing capabilities.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card large">
+                <div class="feature-demo">
+                    <div class="demo-tabs">
+                        <button class="demo-tab active">All</button>
+                        <button class="demo-tab">Library</button>
+                        <button class="demo-tab">Since 2022</button>
+                        <button class="demo-tab">Relevancy</button>
+                    </div>
+                    <div class="demo-article">
+                        <span class="article-type">Article</span>
+                        <span class="article-cited">Cited by 93</span>
+                        <span class="article-if">IF 6.2</span>
+                        <h4>Exploring the Role of Neural Networks in Natural Language Processing: A Comprehensive Survey</h4>
+                        <p class="article-authors">Bahr LS, Bock M, Liebscher D, Bellmann-Strobl J, Franz L, Prüß A et al.</p>
+                        <p class="article-journal"><span class="journal-name">Nature Science</span> · 2023</p>
+                        <blockquote>Interactions between the ribosomal exit tunnel and the nascent peptide can affect translation elongation rates. While previous studies have already demonstrated the feasibility of such interactions, little is known about the nature ...<a href="#">See more</a></blockquote>
+                        <div class="article-actions">
+                            <button class="btn-cite">+ Add citation</button>
+                            <button class="btn-quote">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                Open Quote
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <h3>In-text Citations</h3>
+                <p>Baheth consults the latest research and your PDF uploads. Cite in over 2.6k citation styles</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-demo autocomplete">
+                    <h4>Implications of Climate Change</h4>
+                    <p>Due to their long atmospheric lifetimes and high warming potentials<span class="suggestion">, fluorinated gases contribute significantly to climate change. Efforts have been made to reduce the emissions of these gases through the implementation of international agreements and regulations.</span></p>
+                    <div class="autocomplete-actions">
+                        <button class="btn-accept">Accept →</button>
+                        <button class="btn-customize">Customize ⌘ + J</button>
+                    </div>
+                </div>
+                <h3>AI Autocomplete</h3>
+                <p>Autocomplete will write alongside you to beat writer's block whenever you need a helping hand</p>
+            </div>
+        </div>
+        <div class="features-grid second-row">
+            <div class="feature-card">
+                <div class="feature-demo chat-demo">
+                    <div class="chat-user">
+                        <div class="user-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Francene">
+                        </div>
+                        <span>Francene</span>
+                    </div>
+                    <p class="chat-question">Which papers here are relevant to spatial computing?</p>
+                    <div class="folder-tag">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        HCI Articles
+                    </div>
+                    <div class="thinking">
+                        <div class="thinking-dot"></div>
+                        <span>Baheth is thinking...</span>
+                    </div>
+                </div>
+                <h3>Agentic AI Chat</h3>
+                <p>Quickly understand and summarize your research papers and search for new research with our AI chat assistant</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-demo upload-demo">
+                    <div class="upload-zone">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="upload-icon">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <p>Drag and drop PDFs</p>
+                        <a href="#" class="upload-link">click to browse</a>
+                    </div>
+                    <div class="pdf-preview">
+                        <div class="pdf-icon">
+                            <svg viewBox="0 0 24 24" fill="#dc2626">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8" stroke="white" fill="none"></polyline>
+                                <text x="6" y="18" font-size="6" fill="white" font-weight="bold">.PDF</text>
+                            </svg>
+                        </div>
+                        <span class="pdf-name">Wealth of Nations.pdf</span>
+                    </div>
+                </div>
+                <h3>Generate From Your Files</h3>
+                <p>Bring your research papers to life with source-based generation and collection-level control</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Quote -->
+    <section class="quote-section">
+        <blockquote>
+            <p>Baheth has been a game-changer for my research writing. Its intuitive design and powerful AI make it incredibly easy to get a grip on all of the papers I'm reading.</p>
+            <footer>
+                <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Vito">
+                <span>Vito, PhD Candidate</span>
+            </footer>
+        </blockquote>
+    </section>
+
+    <!-- Verification Section -->
+    <section class="verification">
+        <div class="section-header">
+            <span class="section-label">EASY VERIFICATION</span>
+            <h2>Traceable citations, every time</h2>
+            <p>Every citation links directly to the exact page and<br>paragraph in your source PDFs. Verify sources in one click.</p>
+        </div>
+        <div class="verification-demo">
+            <div class="pdf-viewer">
+                <div class="viewer-header">
+                    <span class="traffic-lights">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </span>
+                    <span class="pdf-icon-small">PDF</span>
+                    <span class="pdf-title">Neural Networks</span>
+                    <span class="page-num">PAGE 1</span>
+                </div>
+                <div class="viewer-content">
+                    <p>Neural networks have demonstrated remarkable capabilities in processing natural language, enabling machines to understand context, sentiment, and semantic relationships.</p>
+                    <p>Recent advancements in transformer architectures have revolutionized the field, allowing for more efficient training and better performance on downstream tasks.</p>
+                    <p>Applications span from machine translation to question answering systems, each benefiting from the robust feature extraction capabilities of deep neural architectures.</p>
+                    <p>Future research should focus on improving interpretability and reducing computational costs, making these systems more accessible to a wider range of applications.</p>
+                </div>
+            </div>
+            <div class="ai-chat-panel">
+                <div class="panel-header">
+                    <span class="traffic-lights">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </span>
+                    <span class="chat-icon">💬</span>
+                    <span>AI Chat</span>
+                </div>
+                <div class="panel-content">
+                    <p>Based on your papers, neural networks have shown remarkable capabilities in natural language processing. Their feasibility has been proven through peer-reviewed research, and future work should prioritize interpretability improvements</p>
+                    <div class="citation-card highlight">
+                        <p>Neural networks have demonstrated remarkable capabilities in processing natural</p>
+                        <div class="citation-source">
+                            <span class="source-num">1</span>
+                            <span>Neural Networks · Page 1</span>
+                        </div>
+                    </div>
+                    <div class="citation-card">
+                        <p>The feasibility of such interactions has been proven in multiple peer-reviewed studies...</p>
+                        <div class="citation-source">
+                            <span class="source-num">2</span>
+                            <span>Neural Networks · Page 1</span>
+                        </div>
+                    </div>
+                    <div class="citation-card">
+                        <p>Future research should focus on improving interpretability and reducing computational...</p>
+                        <div class="citation-source">
+                            <span class="source-num">3</span>
+                            <span>Neural Networks · Page 1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#start" class="btn-cta">Get started <span class="cta-free">– it's free</span></a>
+    </section>
+
+    <!-- Workflow Section -->
+    <section class="workflow">
+        <div class="section-header">
+            <span class="section-label">SAVE HOURS</span>
+            <h2>Upgrade your workflow</h2>
+            <p>Improve your scientific writing, strengthening<br>your arguments, and handling citations.</p>
+        </div>
+        <div class="workflow-grid">
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="3" y1="9" x2="21" y2="9"></line>
+                        <line x1="9" y1="21" x2="9" y2="9"></line>
+                    </svg>
+                </div>
+                <h3>Export</h3>
+                <p>Export your work in .docx, .tex, or .html formats</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="12" y1="18" x2="12" y2="12"></line>
+                        <line x1="9" y1="15" x2="15" y2="15"></line>
+                    </svg>
+                </div>
+                <h3>Import .bib files</h3>
+                <p>Import a .bib to populate your library in seconds</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <line x1="8" y1="6" x2="21" y2="6"></line>
+                        <line x1="8" y1="12" x2="21" y2="12"></line>
+                        <line x1="8" y1="18" x2="21" y2="18"></line>
+                        <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                        <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                        <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                    </svg>
+                </div>
+                <h3>Outline builder</h3>
+                <p>Enter your prompt and get section headings ready for you to flesh out</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                </div>
+                <h3>Multilingual support</h3>
+                <p>Prompt in your language of choice and Baheth will respond accordingly</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </div>
+                <h3>Dark mode</h3>
+                <p>Late night research? Full dark mode support helps reduce eye strain</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <h3>AI Commands</h3>
+                <p>Translate, simplify, explain. Use AI to improve your writing</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon yellow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="2">
+                        <circle cx="12" cy="8" r="7"></circle>
+                        <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                    </svg>
+                </div>
+                <h3>2,600 citation styles</h3>
+                <p>Cite in the style required by your University or target journal</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                    </svg>
+                </div>
+                <h3>PDF fetch</h3>
+                <p>Open access papers will be populated in your library</p>
+            </div>
+            <div class="workflow-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                </div>
+                <h3>Smart paste</h3>
+                <p>Automatic citations when pasting text from your uploaded PDFs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Import Section -->
+    <section class="import-section">
+        <div class="section-header light">
+            <span class="section-label">DATA IMPORT</span>
+            <h2>Import research in seconds</h2>
+            <p>Bring your existing research from Zotero <span class="zotero-icon">Z</span> and Mendeley <span class="mendeley-icon">M</span></p>
+        </div>
+        <div class="import-demo">
+            <div class="import-card">
+                <div class="import-header">
+                    <span class="zotero-logo">Z</span>
+                    <span>Zotero</span>
+                </div>
+                <div class="import-list">
+                    <div class="import-item">
+                        <span class="item-name">Nuclear Fusion</span>
+                        <span class="item-count">10 sources</span>
+                    </div>
+                    <div class="import-item">
+                        <span class="item-name">Machine Learning</span>
+                        <span class="item-count">185 sources</span>
+                    </div>
+                    <div class="import-item">
+                        <span class="item-name">HCI</span>
+                        <span class="item-count">9 sources</span>
+                    </div>
+                </div>
+            </div>
+            <div class="import-card">
+                <div class="import-header">
+                    <span class="baheth-icon">B</span>
+                    <span>Baheth</span>
+                </div>
+                <div class="import-list">
+                    <div class="import-item imported">
+                        <span class="item-name">Nuclear Fusion</span>
+                        <span class="item-status">✓ Imported</span>
+                    </div>
+                    <div class="import-item imported">
+                        <span class="item-name">Machine Learning</span>
+                        <span class="item-status">✓ Imported</span>
+                    </div>
+                    <div class="import-item imported">
+                        <span class="item-name">HCI</span>
+                        <span class="item-status">✓ Imported</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="import-features">
+            <div class="import-feature">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                </div>
+                <h4>Lightening fast</h4>
+                <p>Import collections in seconds</p>
+            </div>
+            <div class="import-feature">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                </div>
+                <h4>Complete Metadata</h4>
+                <p>Source types are preserved</p>
+            </div>
+            <div class="import-feature">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <text x="7" y="18" font-size="6" fill="currentColor">PDF</text>
+                    </svg>
+                </div>
+                <h4>PDFs Included</h4>
+                <p>No need to re-attach any files</p>
+            </div>
+        </div>
+        <a href="#start" class="btn-cta light">Get started <span class="cta-free">– it's free</span></a>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-header">
+            <span class="section-label">CUSTOMER LOVE</span>
+            <h2>Join over 5 million empowered writers</h2>
+            <p>Baheth has helped write over 970 million words. From academic essays, journal articles, to industry reports.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Owdy">
+                    <div class="testimonial-info">
+                        <strong>Owdy</strong>
+                        <span>@Hadeel_Naily</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p>A major shoutout to Baheth AI for straight up saving my life ❤️</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Amazing">
+                    <div class="testimonial-info">
+                        <strong>Amazing</strong>
+                        <span>@_kijanayamwingi</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p>I used Baheth AI for my research paper, and it helped refine my arguments. Definitely a must-have for students.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Girl Next Door">
+                    <div class="testimonial-info">
+                        <strong>Girl Next Door</strong>
+                        <span>@Cyyyyyyyyyynthia</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p>Baheth AI helped me draft articles quickly. Great for research and content creation.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="SARAH">
+                    <div class="testimonial-info">
+                        <strong>SARAH</strong>
+                        <span>@SarahAnnabels</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p>Baheth AI is underrated. It's been a lifesaver for my research papers.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Dk_Stark">
+                    <div class="testimonial-info">
+                        <strong>Dk_Stark</strong>
+                        <span>Dk_Stark</span>
+                    </div>
+                    <svg class="reddit-icon" viewBox="0 0 24 24" fill="#FF4500">
+                        <circle cx="12" cy="12" r="10"></circle>
+                    </svg>
+                </div>
+                <p>Overall, I think Baheth AI is a great tool for academic writing. Its features are well-designed and effective, and the user interface is easy to navigate.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="naadira jamaluddin">
+                    <div class="testimonial-info">
+                        <strong>naadira jamaluddin</strong>
+                        <span>@naadiraisyajay</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p>Baheth AI helps me a lot!!! word, mendeley, quillbot in a single app je.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/men/62.jpg" alt="Mushtaq">
+                    <div class="testimonial-info">
+                        <strong>Mushtaq</strong>
+                        <span>@Mushtaq_Bilal</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p>Baheth, the AI assistant for academic writing, just got BETTER and SMARTER.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/men/78.jpg" alt="Hason Toor">
+                    <div class="testimonial-info">
+                        <strong>Hason Toor</strong>
+                        <span>@hasantoxr</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p class="highlight-text">I thought AI writing was useless. Then I found Baheth AI. It turned out to be much more advanced than I ever could have imagined. Baheth AI = ChatGPT x 10.</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <img src="https://randomuser.me/api/portraits/men/88.jpg" alt="Rahul">
+                    <div class="testimonial-info">
+                        <strong>Rahul</strong>
+                        <span>@sairahul1</span>
+                    </div>
+                    <svg class="twitter-icon" viewBox="0 0 24 24" fill="#1DA1F2">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </div>
+                <p>Baheth is perfect for writing research docs, SOPs, study projects presentations 📝</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="use-cases">
+        <div class="section-header">
+            <span class="section-label">USE CASES</span>
+            <h2>You're in control</h2>
+            <p>Types of content Baheth can help you with</p>
+        </div>
+        <div class="use-cases-grid">
+            <div class="use-case-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                </div>
+                <h3>Literature reviews</h3>
+                <p>Discover, write, and cite relevant research.</p>
+            </div>
+            <div class="use-case-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                    </svg>
+                </div>
+                <h3>Research Papers</h3>
+                <p>Polish your writing to increase submission success.</p>
+            </div>
+            <div class="use-case-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="3" y1="9" x2="21" y2="9"></line>
+                        <line x1="9" y1="21" x2="9" y2="9"></line>
+                    </svg>
+                </div>
+                <h3>Essays</h3>
+                <p>Save hours writing your essay with our AI essay writing tool.</p>
+            </div>
+            <div class="use-case-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                    </svg>
+                </div>
+                <h3>Industry reports</h3>
+                <p>Used source based generation to share industry knowledge.</p>
+            </div>
+            <div class="use-case-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                </div>
+                <h3>Non-fiction books</h3>
+                <p>Easy to control and manage citations and AI suggestions.</p>
+            </div>
+            <div class="use-case-card">
+                <div class="card-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#4f46e5" stroke-width="2">
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                    </svg>
+                </div>
+                <h3>Speeches</h3>
+                <p>Write your next compelling speech in less time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section class="ai-assistant">
+        <div class="section-header">
+            <span class="section-label">AI ASSISTANT</span>
+            <h2>Never write alone</h2>
+            <p>Get suggestions whenever you are stuck<br>or expand your notes into full paragraphs</p>
+        </div>
+        <a href="#start" class="btn-cta">Start writing <span class="cta-free">– it's free</span></a>
+        <div class="assistant-demo">
+            <div class="app-sidebar">
+                <div class="sidebar-user">
+                    <span class="user-icon">👤</span>
+                    <span>Adam West</span>
+                    <span class="collapse">«</span>
+                </div>
+                <nav class="sidebar-nav">
+                    <a href="#" class="nav-item active">
+                        <span class="plus-icon">+</span>
+                        New
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                        Documents
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="3" width="7" height="7"></rect>
+                            <rect x="14" y="14" width="7" height="7"></rect>
+                            <rect x="3" y="14" width="7" height="7"></rect>
+                        </svg>
+                        Library
+                    </a>
+                    <a href="#" class="nav-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        AI Chat
+                    </a>
+                </nav>
+            </div>
+            <div class="app-library">
+                <div class="library-header">
+                    <span>Library</span>
+                    <button class="btn-add-lib">+</button>
+                    <button class="btn-collapse-lib">«</button>
+                </div>
+                <div class="library-search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                    <input type="text" placeholder="Search library...">
+                </div>
+                <div class="library-tabs">
+                    <button class="lib-tab active">Sources</button>
+                    <button class="lib-tab">Collections</button>
+                    <button class="lib-filter">+ Filter</button>
+                </div>
+                <div class="library-items">
+                    <div class="lib-item">
+                        <div class="item-icon blue"></div>
+                        <div class="item-content">
+                            <h4>Artificial Intelligence in Autonomous Vehicles: Challenges and Opportunities</h4>
+                            <p>Anderson and Lee</p>
+                            <p class="item-source">IEEE , 2021</p>
+                        </div>
+                        <div class="item-actions">
+                            <button>+ Cite</button>
+                            <button>↗ View</button>
+                            <button>💬 AI Chat</button>
+                        </div>
+                    </div>
+                    <div class="lib-item">
+                        <div class="item-icon blue"></div>
+                        <div class="item-content">
+                            <h4>The Impact of Climate Change on Coastal Ecosystems: A Case Study of Coral Reefs</h4>
+                            <p>Moore, Turner, and Harris</p>
+                            <p class="item-source">Journal of Ecology , 2023</p>
+                        </div>
+                        <div class="item-actions">
+                            <button>+ Cite</button>
+                            <button>↗ View</button>
+                            <button>💬 AI Chat</button>
+                        </div>
+                    </div>
+                    <div class="lib-item">
+                        <div class="item-icon blue"></div>
+                        <div class="item-content">
+                            <h4>Understanding Dark Matter: Recent Developments in Particle Physics</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="app-editor">
+                <div class="editor-header">
+                    <span class="doc-name">Carbon emission – causes, Impacts, and Potential Solutions</span>
+                    <div class="editor-actions">
+                        <button>Export</button>
+                        <button>Publish</button>
+                        <button class="btn-settings">⚙</button>
+                        <button class="btn-user">👤</button>
+                    </div>
+                </div>
+                <div class="editor-content">
+                    <h1>Carbon emission – causes, Impacts, and Potential Solutions</h1>
+                    <h2>Carbon Dioxide (CO2)</h2>
+                    <p>Carbon dioxide is the most well-known greenhouse gas. It is primarily released into the atmosphere through the burning of fossil fuels, <span class="ai-suggestion">such as coal, oil, and natural gas. Deforestation and land-use changes also contribute to increased levels of CO2 in the atmosphere. (Plass, 2023)</span></p>
+                    <div class="suggestion-actions">
+                        <button class="btn-accept-suggestion">Accept →</button>
+                        <button class="btn-try-again">Try Again</button>
+                        <span class="shortcut">Shift + →</span>
+                    </div>
+                    <h2>Sources and Emissions</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="section-header">
+            <span class="section-label">SUPPORT</span>
+            <h2>Your questions, answered</h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Does Baheth plagiarize?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="faq-answer">
+                    <p>No, Baheth does not plagiarize. Our AI generates original content based on your inputs and the research papers you provide. We also include proper citations to ensure academic integrity.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is there mobile support?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, Baheth is fully responsive and works on mobile devices. You can access your research and documents from anywhere.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is Baheth multilingual?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, Baheth supports multiple languages. You can write and receive suggestions in your preferred language.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Are citations up to date?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, our citation database is regularly updated to include the latest research and publications.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>What are citations?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Citations are references to sources that support your research. They give credit to original authors and help readers verify your information.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Which AI models does Baheth use?</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="faq-answer">
+                    <p>Baheth uses state-of-the-art large language models optimized for academic writing and research assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <img src="Logo/ChatGPT Image Jan 9, 2026, 11_23_38 AM.png" alt="Baheth Logo" class="footer-logo">
+                    <p>The AI-powered workspace to help you read, write, and organize research with ease.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#">Features</a>
+                        <a href="#">Pricing</a>
+                        <a href="#">Use Cases</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Tutorials</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Contact</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Baheth. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="white"></polygon>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
